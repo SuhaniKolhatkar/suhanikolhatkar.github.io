@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guide | Your Name</title>
+  <meta name="description" content="Academic homepage of Your Name">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <nav class="nav-inner">
+      <a class="site-title" href="index.html">Your Name / Site Title</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="blog.html">Blog Posts</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="guide.html">Guide</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" title="Toggle dark mode">☾</button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" title="Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+      <!-- Replace with: <img class="avatar" src="images/profile.jpg" alt="Your Name"> -->
+      <div class="avatar-placeholder">👤</div>
+      <h2 class="author-name">Your Sidebar Name</h2>
+      <p class="author-bio">Short biography for the left-hand sidebar</p>
+      <ul class="author-links">
+        <li><span class="ico">📍</span> Earth</li>
+        <li><span class="ico">🏛</span> Red Brick University</li>
+        <li><span class="ico">✉</span> <a href="mailto:you@example.com">Email</a></li>
+        <li><span class="ico">🎓</span> <a href="#">Google Scholar</a></li>
+        <li><span class="ico">🆔</span> <a href="#">ORCID</a></li>
+        <li><span class="ico">📚</span> <a href="#">PubMed</a></li>
+        <li><span class="ico">💻</span> <a href="#">GitHub</a></li>
+        <li><span class="ico">🦋</span> <a href="#">Bluesky</a></li>
+        <!-- Add more: LinkedIn, X/Twitter, ResearchGate ... -->
+      </ul>
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="content">
+      <h1>Guide: How to edit this site</h1>
+      <p class="lead">You can delete this page (and its navbar link) once your site is set up.</p>
+
+      <h2>File structure</h2>
+<pre><code>academic-site/
+├── index.html          Home / About
+├── publications.html
+├── talks.html
+├── teaching.html
+├── portfolio.html
+├── blog.html
+├── cv.html
+├── guide.html          (this page)
+├── style.css           All styling (colors at the top)
+├── script.js           Dark mode + mobile menu
+├── images/             Profile photo, project images
+└── files/              cv.pdf, paper PDFs, slides</code></pre>
+
+      <h2>Common edits</h2>
+      <ul>
+        <li><strong>Name &amp; sidebar:</strong> the navbar and sidebar are repeated on every page — use find &amp; replace across files.</li>
+        <li><strong>Profile photo:</strong> put <code>profile.jpg</code> in <code>images/</code> and replace the <code>avatar-placeholder</code> div with <code>&lt;img class="avatar" src="images/profile.jpg"&gt;</code>.</li>
+        <li><strong>Add a publication/talk/post:</strong> copy one <code>&lt;article class="item"&gt;</code> block and edit it.</li>
+        <li><strong>Colors &amp; fonts:</strong> change the variables in <code>:root</code> at the top of <code>style.css</code>.</li>
+        <li><strong>Remove a page:</strong> delete the file and its <code>&lt;li&gt;</code> from the navbar in every page.</li>
+      </ul>
+
+      <h2>Publishing on GitHub Pages</h2>
+      <ol>
+        <li>Create a repository named <code>yourusername.github.io</code>.</li>
+        <li>Upload all files from this folder to it.</li>
+        <li>Your site will be live at <code>https://yourusername.github.io</code>.</li>
+      </ol>
+    </main>
+  </div>
+
+  <footer class="footer">
+    &copy; <span id="year"></span> Your Name &middot; Built with plain HTML &amp; CSS
+  </footer>
+
+</body>
+</html>
